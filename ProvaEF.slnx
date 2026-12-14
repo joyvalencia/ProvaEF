@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProvaEF.Consola/ProvaEF.Consola.csproj" />
+  <Project Path="ProvaEF.Data/ProvaEF.Data.csproj" />
+</Solution>
